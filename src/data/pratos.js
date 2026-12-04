@@ -51,12 +51,12 @@ export const pratosPorcoes = [
   {
     id: "coxinha_bacalhau",
     preco: 109.00,
-    imagem: "/null.webp",
+    imagem: "/porcoes/coxinha-bacalhau.webp",
   },
   {
     id: "coxinha_bacalhau_meia",
     preco: 65.00,
-    imagem: "/null.webp",
+    imagem: "/porcoes/coxinha-bacalhau.webp",
   },
   /* Desativado
   {
